@@ -1,0 +1,54 @@
+canonical_identifier: bkk:krp/KR3eg020/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3eg020/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 濕熱條辨
+  identifiers:
+    krp: KR3eg020
+  tags:
+    kr-categories: KR3eg
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eg020.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3eg020_000-jc.yaml, hash: 'sha256:b2d40898afb349f1a7724a3050926ced264ad59f6a9289213e625d66067d7f8a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eg020_000-jc.markers.yaml, hash: 'sha256:b7395dbed9b976dec0b826ced9161ffa217eef3bd888532e8df5eee8abd4b5ea'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eg020_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 8777
+  label: 正文
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eg020_jc_000-d3.h1s1
+    span:
+    - body
+    - 8777
+    - 9383
+  label: 附方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eg020_jc_000-d4.h1s1
+    span:
+    - body
+    - 9383
+    - 10387
+  label: 備用方
+  type: section
+  level: 1
+hash: sha256:78c4203976fcae3cbb42492b9c0d05a01c1a33ab76b8ab60f0e5e32a22cc67fd
