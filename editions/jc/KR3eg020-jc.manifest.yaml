@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3eg020_000-jc.yaml, hash: 'sha256:b2d40898afb349f1a7724a3050926ced264ad59f6a9289213e625d66067d7f8a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eg020_000-jc.markers.yaml, hash: 'sha256:b7395dbed9b976dec0b826ced9161ffa217eef3bd888532e8df5eee8abd4b5ea'}
+  - {seq: 0, role: markers, filename: assets/KR3eg020_000-jc.markers.yaml, hash: 'sha256:87a02a0c1d11df6d48d9dc2cb4d5a9f6ef321cd9f4ba8d5dea9c29ef199307d2'}
 table_of_contents:
 - ref:
     seq: 0
@@ -51,4 +51,4 @@ table_of_contents:
   label: 備用方
   type: section
   level: 1
-hash: sha256:78c4203976fcae3cbb42492b9c0d05a01c1a33ab76b8ab60f0e5e32a22cc67fd
+hash: sha256:2fce734c6ac8f64ff267df91a744095145f9be944bbf9816f7c0b11735bacf67
